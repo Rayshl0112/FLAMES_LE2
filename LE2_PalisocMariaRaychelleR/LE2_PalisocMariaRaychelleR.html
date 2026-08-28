@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratory Exercise 2 - FLAMES Form</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-banner">
+            <h1>ꨄ︎FLAMES Compatibilityꨄ︎</h1>
+            <p class="subtitle"><em>Enter two names and their birthdays</em></p>
+        </div>
+
+
+        <form method="POST" action="LE2_PalisocMariaRaychelleR.php">
+
+            <label for="name1">Your Name:</label>
+            <input type="text" id="name1" name="name1" required
+                   placeholder="e.g. Rodrigo">
+
+            <label for="bday1">Your Birthday:</label>
+            <input type="date" id="bday1" name="bday1" required>
+
+            <label for="name2">Crush's Name:</label>
+            <input type="text" id="name2" name="name2" required
+                   placeholder="e.g. Bong">
+
+            <label for="bday2">Crush's Birthday:</label>
+            <input type="date" id="bday2" name="bday2" required>
+
+            <input type="submit" value="Compute Compatibility">
+        </form>
+    </div>
+</body>
+</html>
